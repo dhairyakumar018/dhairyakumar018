@@ -223,7 +223,10 @@
 <h2 align="center">🐍 Contribution Activity</h2>
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dhairyakumar018"><img src="https://www.gitskins.com/api/section/heatmap?username=dhairyakumar018&theme=github-dark&mode=dark" alt="GitHub Contribution Snake" width="100%" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhairyakumar018/dhairyakumar018/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/dhairyakumar018/dhairyakumar018/output/github-snake.svg" alt="Snake collecting Dhairya Kumar’s GitHub contributions" width="100%" />
+  </picture>
 </p>
 
 ---
