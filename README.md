@@ -126,87 +126,51 @@
 
 <h3 align="center">💻 Programming Languages</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,java,kotlin,cpp&amp;theme=dark" width="328" alt="Python, JavaScript, TypeScript, Java, Kotlin, C++" />
+  <br/><br/>
+  Python · JavaScript · TypeScript · Java · Kotlin · C++
 </p>
 
-<h3 align="center">🎨 Frontend Development</h3>
+<h3 align="center">🎨 Frontend &amp; Android</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,html,css,vite&amp;theme=dark" width="384" alt="React, Next.js, Tailwind CSS, Three.js, HTML, CSS, Vite" />
+  <br/><br/>
+  React · Next.js · Tailwind CSS · Three.js · HTML · CSS · Vite · Jetpack Compose
 </p>
 
-<h3 align="center">⚙️ Backend Development & Frameworks</h3>
+<h3 align="center">⚙️ Backend &amp; APIs</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=express" alt="Express.js" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask&amp;theme=dark" width="216" alt="Node.js, Express, FastAPI, Flask" />
+  <br/><br/>
+  Node.js · Express · FastAPI · Flask · REST APIs
 </p>
 
-<h3 align="center">🗄️ Databases & Caching</h3>
+<h3 align="center">🧠 AI &amp; Computer Vision</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=opencv&amp;theme=dark" width="48" alt="OpenCV" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" />
+  <br/><br/>
+  OpenCV · NumPy · Pandas · YOLOv8 · Deep SORT<br/>RAG · LangChain · LangGraph · Gemini API · Ollama · Prompt engineering
 </p>
 
-<h3 align="center">☁️ Cloud Platforms</h3>
+<h3 align="center">🗄️ Databases</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle Cloud" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Microsoft Azure" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite&amp;theme=dark" width="160" alt="PostgreSQL, MongoDB, SQLite" />
+  <br/><br/>
+  PostgreSQL · MongoDB · SQLite · ChromaDB · Cloudflare D1
 </p>
 
-<h3 align="center">🚀 DevOps & Infrastructure</h3>
+<h3 align="center">☁️ Cloud &amp; Automation</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=cloudflare,gcp,docker,githubactions&amp;theme=dark" width="216" alt="Cloudflare Pages, Google Cloud Run, Docker Compose, GitHub Actions" />
+  <br/><br/>
+  Cloudflare Pages · Google Cloud Run · Docker Compose · GitHub Actions
 </p>
 
-<h3 align="center">🛠️ Developer Tools & Design</h3>
+<h3 align="center">🛠️ Developer Tools</h3>
 <p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,androidstudio,postman,arduino&amp;theme=dark" width="328" alt="Git, GitHub, Linux / WSL, Android Studio, Postman, Arduino" />
+  <br/><br/>
+  Git · GitHub · Linux / WSL · Android Studio · Postman · Arduino
 </p>
 
 </div>
