@@ -107,11 +107,13 @@
 
 | 🚀 Project | 📖 Description |
 | :--- | :--- |
-| **[YearCraft](https://github.com/dhairyakumar018?tab=repositories)** | No description provided. |
-| **[FableBox](https://github.com/dhairyakumar018?tab=repositories)** | Fable Box is a private digital family memory platform designed to preserve, organize, and revisit cherished moments from weddings, birthdays, anniversaries, festivals, and family gatherings. Built with React, Node.js, MongoDB, and cloud storage to keep family memories accessible across generations. |
-| **[Academic-Registration-Portal-Y24](https://github.com/dhairyakumar018?tab=repositories)** | Academic registration portal for KLEF Y24 (CSE-2) students and administrators. Supports cluster allocation, bucket-based course selection, faculty preference ranking, faculty directory lookup, student profile and password management, and centralized administrative oversight. |
-| **[G-Bhaanu](https://github.com/dhairyakumar018?tab=repositories)** | No description provided. |
-| **[Zyndex](https://github.com/dhairyakumar018?tab=repositories)** | No description provided. |
+| **[LaunchFolio](https://github.com/dhairyakumar018/LaunchFolio)** | Build a résumé and portfolio with AI, then publish the site on Cloudflare. |
+| **[ECHO-AI](https://github.com/dhairyakumar018/ECHO-AI)** | Chat by voice or text in English, Hindi or Hinglish with a local Windows companion that remembers conversations and searches your documents. |
+| **[ServiceFlow AI](https://github.com/dhairyakumar018/ServiceFlow-AI)** | A multilingual scheduling demo that uses synthetic customer data and simulated calls to match service requests with technicians. |
+| **[AXiS](https://github.com/dhairyakumar018/AXiS)** | A voice-controlled desktop assistant that opens apps, searches the web and organizes files from a floating control panel. |
+| **[Community Hero](https://github.com/dhairyakumar018/Community__Hero)** | Report neighborhood issues on an interactive map and use AI to route reports to the right civic team. |
+| **[Rag-Pipeline](https://github.com/dhairyakumar018/Rag-Pipeline)** | Ask questions about Markdown and text files. ChromaDB finds relevant passages and Gemini uses them to answer. |
+| **[MechStrike](https://github.com/dhairyakumar018/MechStrike)** | An 8×8 tactics game where you and the AI choose moves at the same time. Predict where your opponent will be when your shot lands. |
 
 </div>
 <!-- PROJECTS:END -->
