@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-  <em>I used to talk to my laptop. Now it replies in Hinglish.</em>
+  <em>I turn “what if” into “it works.”</em>
 </h3>
 
 <p align="center">
