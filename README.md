@@ -50,55 +50,30 @@
 
 <h2 align="center">📊 GitHub Stats & Overview</h2>
 
-<table align="center" width="90%" border="0">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dhairyakumar018&amp;theme=nightowl" width="100%" alt="Public repositories by language" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img
-        src="https://streak-stats.demolab.com?user=dhairyakumar018&amp;theme=nightowl&amp;hide_border=true"
-        width="100%"
-        alt="Dhairya Kumar GitHub Streak"
-      />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dhairyakumar018&amp;theme=nightowl" alt="Contribution timeline" />
+</p>
 
-<br/>
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dhairyakumar018&amp;theme=nightowl" alt="GitHub activity totals" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dhairyakumar018&amp;theme=nightowl" alt="Commits by hour (UTC)" />
+</p>
+
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dhairyakumar018&amp;theme=nightowl" alt="Repositories by language" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dhairyakumar018&amp;theme=nightowl" alt="Commits by language" />
+</p>
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=dhairyakumar018&amp;theme=nightowl&amp;hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 <p align="center">
   <em>Somewhere in those commits is a one-line fix that took three hours.</em>
 </p>
 
-<br/>
-
 <p align="center">
-  <img
-    width="48%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dhairyakumar018&theme=nightowl"
-    <em>✏️ Say this in your own words.</em>
-  />
-  &nbsp;
-  <img
-    width="48%"
-    <em>✏️ Say this in your own words.</em>
-    <em>✏️ Say this in your own words.</em>
-  />
-</p>
-
-<br/>
-
-<p align="center">
-  <!---->✏️ Say this in your own words.</em>
-    width="100%"
-  />
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Joined%20GitHub-July%2018%2C%202025-011627?style=flat-square&logo=github&logoColor=7fdbca&labelColor=0b2942&color=011627" alt="Joined GitHub July 18, 2025" />
+  <img src="https://img.shields.io/badge/Joined%20GitHub-October%208%2C%202025-011627?style=flat-square&logo=github&logoColor=7fdbca&labelColor=0b2942&color=011627" alt="Joined GitHub October 8, 2025" />
 </p>
 
 ---
