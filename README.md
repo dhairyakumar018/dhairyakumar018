@@ -180,29 +180,26 @@
 <h2 align="center">🌐 Community & Leadership</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/KLEF-ACM%20Student%20Chapter-0075FF?style=for-the-badge&logo=acm&logoColor=white" alt="KLEF ACM" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Role-Web%20Master-FF6C37?style=for-the-badge" alt="Role Web Master" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Community-Tech%20%26%20Open%20Source-2EA44F?style=for-the-badge" alt="Tech & Open Source" />
+  <strong>🏆 Team HealX · Global Design Thinking Challenge · ₹50,000 team prize</strong>
+  <br/>I also took part in the 2026 Innovate X Hackathon at NIET Greater Noida.
 </p>
 
 <table width="100%">
   <tr>
-    <td width="33%" align="center">
+    <td width="33%" align="center" valign="top">
+      <h3>🤝</h3>
+      <b>Team HealX</b>
+      <p>I helped build Aangika, an app that turns Indian and American Sign Language into speech. Our team won the Milestone Award at NIET’s Segue 3.0.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
       <h3>🌐</h3>
-      <b>Digital Presence & Infrastructure</b>
-      <p><em>✏️ Say this in your own words.</em></p>
+      <b>KanaDojo</b>
+      <p>I added a trivia question to this Japanese learning platform and fixed a failing CI check before review. <a href="https://github.com/lingdojo/kana-dojo/pull/23796">PR #23796</a> was merged.</p>
     </td>
-    <td width="33%" align="center">
-      <h3>👥</h3>
-      <b>Mentorship & Collaboration</b>
-      <p><em>✏️ Say this in your own words.</em></p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🚀</h3>
-      <b>Technical Initiatives</b>
-      <p><em>✏️ Say this in your own words.</em></p>
+    <td width="33%" align="center" valign="top">
+      <h3>🌱</h3>
+      <b>First Contributions</b>
+      <p>I practiced the fork, branch and pull request workflow by adding my name to the contributors list. <a href="https://github.com/firstcontributions/first-contributions/pull/120409">PR #120409</a> was merged.</p>
     </td>
   </tr>
 </table>
