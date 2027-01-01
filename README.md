@@ -236,7 +236,7 @@
 </p>
 
 <h3 align="center">
-  <em>✏️ Say this in your own words.</em>
+  <em>It works. I have one more “what if” though 👀</em>
 </h3>
 
 <p align="center">
