@@ -209,17 +209,13 @@
 <h2 align="center">🔗 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-handle" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" />
-  </a>
+  <a href="https://www.linkedin.com/in/dhairya-kumar-a77b2b35b" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40" /></a>
   &nbsp;&nbsp;
-  <a href="mailto:you@example.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Email" width="40" height="40" />
-  </a>
+  <a href="mailto:gdhairya29@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="40" height="40" /></a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/g_bhaanu_sai" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram" width="40" height="40" />
-  </a>
+  <a href="https://github.com/dhairyakumar018" title="GitHub"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40" /></a>
+  &nbsp;&nbsp;
+  <a href="https://dhairya-portfolio.pages.dev/" title="Portfolio"><img src="https://img.icons8.com/color/96/domain--v1.png" alt="Portfolio" width="40" height="40" /></a>
 </p>
 
 ---
