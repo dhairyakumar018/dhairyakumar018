@@ -233,16 +233,8 @@
 
 ---
 
-<p align="center">
-  <!---->
-</p>
-
 <h3 align="center">
   <em>It works. I have one more “what if” though 👀</em>
 </h3>
 
-<p align="center">
-  <sub>Designed & Developed by <a href="https://github.com/dhairyakumar018">@dhairyakumar018</a></sub>
-</p>
-
-<p align="center"><sub>Dhairya Kumar · <a href="https://www.gitskins.com/readme-generator?template=community-builder-s-showcase-ptec">Builder&#39;s Showcase</a> template by <a href="https://www.gitskins.com/creators/BhaanuG">@BhaanuG</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dhairyakumar018">GitSkins</a></sub></p>
+<p align="center"><sub><a href="https://github.com/dhairyakumar018">Dhairya Kumar</a> · <a href="https://dhairya-portfolio.pages.dev/">Portfolio ↗</a></sub></p>
