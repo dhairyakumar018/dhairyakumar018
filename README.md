@@ -82,20 +82,22 @@
 
 <!-- ACHIEVEMENTS:START -->
 <p align="center">
-  <a href="https://github.com/dhairyakumar018?tab=achievements" target="_blank">
-    <img src="https://github.githubassets.com/assets/quickdraw-default--light-8f798b35341a.png" width="90" alt="Achievement: Quickdraw" title="Achievement: Quickdraw" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/dhairyakumar018?tab=achievements" target="_blank">
-    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="Achievement: YOLO" title="Achievement: YOLO" />
-  </a>
+  <a href="https://github.com/dhairyakumar018?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="90" alt="GitHub achievement: Pull Shark" title="Pull Shark" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/dhairyakumar018?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="GitHub achievement: YOLO" title="YOLO" /></a>
 </p>
 <!-- ACHIEVEMENTS:END -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Developer%20Program-Member-0969DA?style=flat-square&logo=github&logoColor=white" alt="Developer Program Member" />
+<img src="https://img.shields.io/badge/Segue%203.0-Milestone%20Award-926008?style=flat-square" alt="Segue 3.0 — Milestone Award" />
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/GitHub-PRO-8957E5?style=flat-square&logo=github&logoColor=white" alt="GitHub PRO" />
+<img src="https://img.shields.io/badge/Innovate%20X%202026-Participant-0969DA?style=flat-square" alt="Innovate X 2026 — Participant" />
+  &nbsp;&nbsp;
+<a href="https://github.com/lingdojo/kana-dojo/pull/23796"><img src="https://img.shields.io/badge/KanaDojo-Merged%20PR-22734D?style=flat-square" alt="KanaDojo — Merged PR" /></a>
+</p>
+
+<p align="center">
+  Team HealX won the <strong>Milestone Award</strong> and a ₹50,000 team prize for Aangika at NIET’s Global Design Thinking Challenge.
 </p>
 
 ---
