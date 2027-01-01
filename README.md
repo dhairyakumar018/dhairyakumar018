@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=70&lines=Hi!+I'm+dhairyakumar018+%F0%9F%91%8B" alt="Hey I'm Dhairya Kumarali" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=70&lines=Hi!+I%27m+Dhairya+Kumar+%F0%9F%91%8B" alt="Hi! I'm Dhairya Kumar 👋" />
 </p>
 
 <h3 align="center">
-  <em>✏️ A one-line intro about you.</em>
+  <em>I used to talk to my laptop. Now it replies in Hinglish.</em>
 </h3>
 
 <p align="center">
@@ -14,13 +14,13 @@
 
 <h2 align="center">📌 About Me</h2>
 
-- 🎓 <em>✏️ A sentence about you and what you do.</em>
-- 🌐 <em>✏️ A sentence about you and what you do.</em>
-- 💻 <em>✏️ A sentence about you and what you do.</em>
-- 🎨 <em>✏️ A sentence about you and what you do.</em>
-- 🧠 <em>✏️ A sentence about you and what you do.</em>
-- 🚀 <em>✏️ A sentence about you and what you do.</em>
-- 🛠️ <em>✏️ A sentence about you and what you do.</em>
+- 🎓 Studying Computer Science at **NIET, Greater Noida** · Class of 2029
+- 🌐 Built [LaunchFolio](https://github.com/dhairyakumar018/LaunchFolio) because making a portfolio shouldn't be a whole side quest.
+- 💻 My desktop experiment is [AXiS](https://github.com/dhairyakumar018/AXiS). I say the word, it opens apps and sorts files.
+- 🎨 I gave AXiS a tiny floating pill for a UI. My desktop has enough windows.
+- 🧠 [ECHO-AI](https://github.com/dhairyakumar018/ECHO-AI) runs locally and chats in English, Hindi and Hinglish.
+- 🕹️ In [MechStrike](https://github.com/dhairyakumar018/MechStrike), you and the AI move at the same time. Good luck reading its mind.
+- 🛠️ My usual lineup is Python, TypeScript, React and FastAPI.
 
 ---
 
@@ -31,17 +31,17 @@
     <td width="33%" align="center">
       <h3>💻</h3>
       <b>Full-Stack Development</b>
-      <p><em>✏️ Say this in your own words.</em></p>
+      <p><em>I build both sides of the submit button, from the React form to the API.</em></p>
     </td>
     <td width="33%" align="center">
       <h3>🤖</h3>
       <b>AI Integration</b>
-      <p><em>✏️ Say this in your own words.</em></p>
+      <p><em>I connect voice models and document search so you can talk to your notes.</em></p>
     </td>
     <td width="33%" align="center">
       <h3>🎨</h3>
       <b>UI/UX Design</b>
-      <p><em>✏️ Say this in your own words.</em></p>
+      <p><em>I like small details, like a desktop pill that expands when it starts listening.</em></p>
     </td>
   </tr>
 </table>
@@ -53,11 +53,11 @@
 <table align="center" width="90%" border="0">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <!---->
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dhairyakumar018&amp;theme=nightowl" width="100%" alt="Public repositories by language" />
     </td>
     <td width="50%" align="center" valign="middle">
       <img
-        <em>✏️ Say this in your own words.</em>
+        src="https://streak-stats.demolab.com?user=dhairyakumar018&amp;theme=nightowl&amp;hide_border=true"
         width="100%"
         alt="Dhairya Kumar GitHub Streak"
       />
@@ -68,8 +68,7 @@
 <br/>
 
 <p align="center">
-  <!---->✏️ Say this in your own words.</em>
-  />
+  <em>Somewhere in those commits is a one-line fix that took three hours.</em>
 </p>
 
 <br/>
